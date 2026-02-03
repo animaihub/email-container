@@ -1,0 +1,7 @@
+{
+  "name": "ZenMail Marketer Dashboard",
+  "description": "A clean, efficient email campaign management system for digital marketers, featuring real-time analytics and AI-powered email drafting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
